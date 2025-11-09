@@ -1,0 +1,1 @@
+{"version":3,"file":"fonts.d.ts","sourceRoot":"","sources":["../../../../src/examples/rich-text-font-extensions/fonts.ts"],"names":[],"mappings":"AAAA,OAAO,EAAiB,UAAU,EAAE,MAAM,QAAQ,CAAA;AAIlD,eAAO,MAAM,qBAAqB,EAAE;IACnC,CAAC,GAAG,EAAE,MAAM,GAAG;QAAE,CAAC,GAAG,EAAE,MAAM,GAAG;YAAE,CAAC,GAAG,EAAE,MAAM,GAAG,UAAU,CAAA;SAAE,CAAA;KAAE,CAAA;CAsFvB,CAAA"}

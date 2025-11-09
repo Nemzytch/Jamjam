@@ -1,0 +1,1 @@
+{"version":3,"file":"WandPartSchema.d.ts","sourceRoot":"","sources":["../../../src/schema/parts/WandPartSchema.ts"],"names":[],"mappings":"AAAA,OAAO,CAAC,MAAM,KAAK,CAAA;AACnB,OAAO,EAAE,IAAI,EAAE,MAAM,SAAS,CAAA;AAE9B,MAAM,WAAW,QAAQ;IACxB,IAAI,EAAE,MAAM,CAAA;IACZ,IAAI,EAAE,IAAI,CAAC,MAAM,CAAC,CAAA;CAClB;AACD,eAAO,MAAM,cAAc;;;iBAGzB,CAAA"}

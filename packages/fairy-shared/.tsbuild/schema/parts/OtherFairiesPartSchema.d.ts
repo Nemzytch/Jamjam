@@ -1,0 +1,40 @@
+import z from 'zod';
+export type OtherFairiesPart = z.infer<typeof OtherFairiesPartSchema>;
+export declare const OtherFairiesPartSchema: z.ZodObject<{
+    type: z.ZodLiteral<"otherFairies">;
+    otherFairies: z.ZodArray<z.ZodObject<{
+        id: z.ZodString;
+        name: z.ZodString;
+        position: z.ZodObject<{
+            x: z.ZodNumber;
+            y: z.ZodNumber;
+        }, z.core.$strip>;
+        isGenerating: z.ZodBoolean;
+        bounds: z.ZodNullable<z.ZodObject<{
+            x: z.ZodNumber;
+            y: z.ZodNumber;
+            w: z.ZodNumber;
+            h: z.ZodNumber;
+        }, z.core.$strip>>;
+        personality: z.ZodString;
+        currentProjectId: z.ZodNullable<z.ZodString>;
+    }, z.core.$strip>>;
+    thisFairy: z.ZodObject<{
+        id: z.ZodString;
+        name: z.ZodString;
+        position: z.ZodObject<{
+            x: z.ZodNumber;
+            y: z.ZodNumber;
+        }, z.core.$strip>;
+        isGenerating: z.ZodBoolean;
+        bounds: z.ZodNullable<z.ZodObject<{
+            x: z.ZodNumber;
+            y: z.ZodNumber;
+            w: z.ZodNumber;
+            h: z.ZodNumber;
+        }, z.core.$strip>>;
+        personality: z.ZodString;
+        currentProjectId: z.ZodNullable<z.ZodString>;
+    }, z.core.$strip>;
+}, z.core.$strip>;
+//# sourceMappingURL=OtherFairiesPartSchema.d.ts.map

@@ -1,0 +1,1 @@
+{"version":3,"file":"curved-arrow.d.ts","sourceRoot":"","sources":["../../../../src/lib/shapes/arrow/curved-arrow.ts"],"names":[],"mappings":"AAAA,OAAO,EACN,MAAM,EAIN,YAAY,EAOZ,MAAM,gBAAgB,CAAA;AACvB,OAAO,EAAa,WAAW,EAAE,MAAM,eAAe,CAAA;AACtD,OAAO,EAIN,eAAe,EAKf,MAAM,UAAU,CAAA;AAGjB,wBAAgB,kBAAkB,CACjC,MAAM,EAAE,MAAM,EACd,KAAK,EAAE,YAAY,EACnB,QAAQ,EAAE,eAAe,GACvB,WAAW,CAwXb"}

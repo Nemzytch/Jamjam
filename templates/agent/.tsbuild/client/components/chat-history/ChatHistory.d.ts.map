@@ -1,0 +1,1 @@
+{"version":3,"file":"ChatHistory.d.ts","sourceRoot":"","sources":["../../../../client/components/chat-history/ChatHistory.tsx"],"names":[],"mappings":"AAEA,OAAO,EAAE,WAAW,EAAE,MAAM,yBAAyB,CAAA;AA8BrD,wBAAgB,WAAW,CAAC,EAAE,KAAK,EAAE,EAAE;IAAE,KAAK,EAAE,WAAW,CAAA;CAAE,2CA0D5D"}

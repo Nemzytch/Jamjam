@@ -1,0 +1,1 @@
+{"version":3,"file":"MicroSelectTool.d.ts","sourceRoot":"","sources":["../../../../src/examples/only-editor/MicroSelectTool.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,SAAS,EAAE,gBAAgB,EAAE,kBAAkB,EAAiB,MAAM,QAAQ,CAAA;AAKvF,qBAAa,eAAgB,SAAQ,SAAS;IAC7C,OAAgB,EAAE,SAAW;IAEpB,aAAa,CAAC,IAAI,EAAE,kBAAkB;IA0BtC,aAAa,CAAC,IAAI,EAAE,gBAAgB;CAsC7C"}

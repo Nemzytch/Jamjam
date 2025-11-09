@@ -1,0 +1,14 @@
+import { Editor } from '../../Editor';
+export declare class TickManager {
+    editor: Editor;
+    constructor(editor: Editor);
+    cancelRaf?: null | (() => void);
+    isPaused: boolean;
+    now: number;
+    start(): void;
+    tick(): void;
+    dispose(): void;
+    private prevPoint;
+    updatePointerVelocity(elapsed: number): void;
+}
+//# sourceMappingURL=TickManager.d.ts.map

@@ -14,10 +14,10 @@ lerna-debug.log*
 *.tmp.ts
 
 node_modules
-dist
-dist-cjs
-dist-esm
-.tsbuild*
+# dist
+# dist-cjs
+# dist-esm
+# .tsbuild*
 .lazy
 dist-ssr
 *.local
@@ -39,7 +39,7 @@ dist-ssr
 coverage
 
 **/*.env
-**/*.tsbuildinfo
+# **/*.tsbuildinfo
 
 **/*.css.map
 **/*.js.map
@@ -85,7 +85,7 @@ packages/*/api/public.d.ts
 
 apps/examples/www/index.css
 apps/examples/www/index.js
-.tsbuild
+# .tsbuild
 
 apps/examples/build.esbuild.json
 

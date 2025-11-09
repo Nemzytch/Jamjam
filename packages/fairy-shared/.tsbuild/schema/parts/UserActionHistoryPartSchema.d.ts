@@ -1,0 +1,416 @@
+import z from 'zod';
+export type UserActionHistoryPart = z.infer<typeof UserActionHistoryPartSchema>;
+export declare const UserActionHistoryPartSchema: z.ZodObject<{
+    type: z.ZodLiteral<"userActionHistory">;
+    added: z.ZodArray<z.ZodObject<{
+        shapeId: z.ZodString;
+        type: z.ZodUnion<z.ZodLiteral<"rectangle" | "ellipse" | "triangle" | "diamond" | "hexagon" | "pill" | "cloud" | "x-box" | "check-box" | "heart" | "pentagon" | "octagon" | "star" | "parallelogram-right" | "parallelogram-left" | "trapezoid" | "fat-arrow-right" | "fat-arrow-left" | "fat-arrow-up" | "fat-arrow-down" | "note" | "text" | "line" | "arrow" | "draw" | "unknown">[]>;
+    }, z.core.$strip>>;
+    removed: z.ZodArray<z.ZodObject<{
+        shapeId: z.ZodString;
+        type: z.ZodUnion<z.ZodLiteral<"rectangle" | "ellipse" | "triangle" | "diamond" | "hexagon" | "pill" | "cloud" | "x-box" | "check-box" | "heart" | "pentagon" | "octagon" | "star" | "parallelogram-right" | "parallelogram-left" | "trapezoid" | "fat-arrow-right" | "fat-arrow-left" | "fat-arrow-up" | "fat-arrow-down" | "note" | "text" | "line" | "arrow" | "draw" | "unknown">[]>;
+    }, z.core.$strip>>;
+    updated: z.ZodArray<z.ZodObject<{
+        shapeId: z.ZodString;
+        type: z.ZodUnion<z.ZodLiteral<"rectangle" | "ellipse" | "triangle" | "diamond" | "hexagon" | "pill" | "cloud" | "x-box" | "check-box" | "heart" | "pentagon" | "octagon" | "star" | "parallelogram-right" | "parallelogram-left" | "trapezoid" | "fat-arrow-right" | "fat-arrow-left" | "fat-arrow-up" | "fat-arrow-down" | "note" | "text" | "line" | "arrow" | "draw" | "unknown">[]>;
+        before: z.ZodUnion<(z.ZodObject<{
+            _type: z.ZodOptional<z.ZodEnum<{
+                rectangle: "rectangle";
+                ellipse: "ellipse";
+                triangle: "triangle";
+                diamond: "diamond";
+                hexagon: "hexagon";
+                pill: "pill";
+                cloud: "cloud";
+                "x-box": "x-box";
+                "check-box": "check-box";
+                heart: "heart";
+                pentagon: "pentagon";
+                octagon: "octagon";
+                star: "star";
+                "parallelogram-right": "parallelogram-right";
+                "parallelogram-left": "parallelogram-left";
+                trapezoid: "trapezoid";
+                "fat-arrow-right": "fat-arrow-right";
+                "fat-arrow-left": "fat-arrow-left";
+                "fat-arrow-up": "fat-arrow-up";
+                "fat-arrow-down": "fat-arrow-down";
+            }>>;
+            color: z.ZodOptional<z.ZodEnum<{
+                red: "red";
+                "light-red": "light-red";
+                green: "green";
+                "light-green": "light-green";
+                blue: "blue";
+                "light-blue": "light-blue";
+                orange: "orange";
+                yellow: "yellow";
+                black: "black";
+                violet: "violet";
+                "light-violet": "light-violet";
+                grey: "grey";
+                white: "white";
+            }>>;
+            fill: z.ZodOptional<z.ZodEnum<{
+                none: "none";
+                tint: "tint";
+                background: "background";
+                solid: "solid";
+                pattern: "pattern";
+            }>>;
+            h: z.ZodOptional<z.ZodNumber>;
+            note: z.ZodOptional<z.ZodString>;
+            shapeId: z.ZodOptional<z.ZodString>;
+            text: z.ZodOptional<z.ZodOptional<z.ZodString>>;
+            textAlign: z.ZodOptional<z.ZodOptional<z.ZodEnum<{
+                start: "start";
+                middle: "middle";
+                end: "end";
+            }>>>;
+            w: z.ZodOptional<z.ZodNumber>;
+            x: z.ZodOptional<z.ZodNumber>;
+            y: z.ZodOptional<z.ZodNumber>;
+        }, z.core.$strip> | z.ZodObject<{
+            _type: z.ZodOptional<z.ZodLiteral<"line">>;
+            color: z.ZodOptional<z.ZodEnum<{
+                red: "red";
+                "light-red": "light-red";
+                green: "green";
+                "light-green": "light-green";
+                blue: "blue";
+                "light-blue": "light-blue";
+                orange: "orange";
+                yellow: "yellow";
+                black: "black";
+                violet: "violet";
+                "light-violet": "light-violet";
+                grey: "grey";
+                white: "white";
+            }>>;
+            note: z.ZodOptional<z.ZodString>;
+            shapeId: z.ZodOptional<z.ZodString>;
+            x1: z.ZodOptional<z.ZodNumber>;
+            x2: z.ZodOptional<z.ZodNumber>;
+            y1: z.ZodOptional<z.ZodNumber>;
+            y2: z.ZodOptional<z.ZodNumber>;
+        }, z.core.$strip> | z.ZodObject<{
+            _type: z.ZodOptional<z.ZodLiteral<"note">>;
+            color: z.ZodOptional<z.ZodEnum<{
+                red: "red";
+                "light-red": "light-red";
+                green: "green";
+                "light-green": "light-green";
+                blue: "blue";
+                "light-blue": "light-blue";
+                orange: "orange";
+                yellow: "yellow";
+                black: "black";
+                violet: "violet";
+                "light-violet": "light-violet";
+                grey: "grey";
+                white: "white";
+            }>>;
+            note: z.ZodOptional<z.ZodString>;
+            shapeId: z.ZodOptional<z.ZodString>;
+            text: z.ZodOptional<z.ZodOptional<z.ZodString>>;
+            x: z.ZodOptional<z.ZodNumber>;
+            y: z.ZodOptional<z.ZodNumber>;
+        }, z.core.$strip> | z.ZodObject<{
+            _type: z.ZodOptional<z.ZodLiteral<"text">>;
+            anchor: z.ZodOptional<z.ZodEnum<{
+                "bottom-center": "bottom-center";
+                "bottom-left": "bottom-left";
+                "bottom-right": "bottom-right";
+                "center-left": "center-left";
+                "center-right": "center-right";
+                center: "center";
+                "top-center": "top-center";
+                "top-left": "top-left";
+                "top-right": "top-right";
+            }>>;
+            color: z.ZodOptional<z.ZodEnum<{
+                red: "red";
+                "light-red": "light-red";
+                green: "green";
+                "light-green": "light-green";
+                blue: "blue";
+                "light-blue": "light-blue";
+                orange: "orange";
+                yellow: "yellow";
+                black: "black";
+                violet: "violet";
+                "light-violet": "light-violet";
+                grey: "grey";
+                white: "white";
+            }>>;
+            fontSize: z.ZodOptional<z.ZodOptional<z.ZodNumber>>;
+            note: z.ZodOptional<z.ZodString>;
+            shapeId: z.ZodOptional<z.ZodString>;
+            text: z.ZodOptional<z.ZodString>;
+            width: z.ZodOptional<z.ZodOptional<z.ZodNumber>>;
+            wrap: z.ZodOptional<z.ZodOptional<z.ZodBoolean>>;
+            x: z.ZodOptional<z.ZodNumber>;
+            y: z.ZodOptional<z.ZodNumber>;
+        }, z.core.$strip> | z.ZodObject<{
+            _type: z.ZodOptional<z.ZodLiteral<"arrow">>;
+            color: z.ZodOptional<z.ZodEnum<{
+                red: "red";
+                "light-red": "light-red";
+                green: "green";
+                "light-green": "light-green";
+                blue: "blue";
+                "light-blue": "light-blue";
+                orange: "orange";
+                yellow: "yellow";
+                black: "black";
+                violet: "violet";
+                "light-violet": "light-violet";
+                grey: "grey";
+                white: "white";
+            }>>;
+            fromId: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+            note: z.ZodOptional<z.ZodString>;
+            shapeId: z.ZodOptional<z.ZodString>;
+            text: z.ZodOptional<z.ZodOptional<z.ZodString>>;
+            toId: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+            x1: z.ZodOptional<z.ZodNumber>;
+            x2: z.ZodOptional<z.ZodNumber>;
+            y1: z.ZodOptional<z.ZodNumber>;
+            y2: z.ZodOptional<z.ZodNumber>;
+            bend: z.ZodOptional<z.ZodOptional<z.ZodNumber>>;
+        }, z.core.$strip> | z.ZodObject<{
+            _type: z.ZodOptional<z.ZodLiteral<"draw">>;
+            color: z.ZodOptional<z.ZodEnum<{
+                red: "red";
+                "light-red": "light-red";
+                green: "green";
+                "light-green": "light-green";
+                blue: "blue";
+                "light-blue": "light-blue";
+                orange: "orange";
+                yellow: "yellow";
+                black: "black";
+                violet: "violet";
+                "light-violet": "light-violet";
+                grey: "grey";
+                white: "white";
+            }>>;
+            fill: z.ZodOptional<z.ZodOptional<z.ZodEnum<{
+                none: "none";
+                tint: "tint";
+                background: "background";
+                solid: "solid";
+                pattern: "pattern";
+            }>>>;
+            note: z.ZodOptional<z.ZodString>;
+            shapeId: z.ZodOptional<z.ZodString>;
+        }, z.core.$strip> | z.ZodObject<{
+            _type: z.ZodOptional<z.ZodLiteral<"unknown">>;
+            note: z.ZodOptional<z.ZodString>;
+            shapeId: z.ZodOptional<z.ZodString>;
+            subType: z.ZodOptional<z.ZodString>;
+            x: z.ZodOptional<z.ZodNumber>;
+            y: z.ZodOptional<z.ZodNumber>;
+        }, z.core.$strip>)[]>;
+        after: z.ZodUnion<(z.ZodObject<{
+            _type: z.ZodOptional<z.ZodEnum<{
+                rectangle: "rectangle";
+                ellipse: "ellipse";
+                triangle: "triangle";
+                diamond: "diamond";
+                hexagon: "hexagon";
+                pill: "pill";
+                cloud: "cloud";
+                "x-box": "x-box";
+                "check-box": "check-box";
+                heart: "heart";
+                pentagon: "pentagon";
+                octagon: "octagon";
+                star: "star";
+                "parallelogram-right": "parallelogram-right";
+                "parallelogram-left": "parallelogram-left";
+                trapezoid: "trapezoid";
+                "fat-arrow-right": "fat-arrow-right";
+                "fat-arrow-left": "fat-arrow-left";
+                "fat-arrow-up": "fat-arrow-up";
+                "fat-arrow-down": "fat-arrow-down";
+            }>>;
+            color: z.ZodOptional<z.ZodEnum<{
+                red: "red";
+                "light-red": "light-red";
+                green: "green";
+                "light-green": "light-green";
+                blue: "blue";
+                "light-blue": "light-blue";
+                orange: "orange";
+                yellow: "yellow";
+                black: "black";
+                violet: "violet";
+                "light-violet": "light-violet";
+                grey: "grey";
+                white: "white";
+            }>>;
+            fill: z.ZodOptional<z.ZodEnum<{
+                none: "none";
+                tint: "tint";
+                background: "background";
+                solid: "solid";
+                pattern: "pattern";
+            }>>;
+            h: z.ZodOptional<z.ZodNumber>;
+            note: z.ZodOptional<z.ZodString>;
+            shapeId: z.ZodOptional<z.ZodString>;
+            text: z.ZodOptional<z.ZodOptional<z.ZodString>>;
+            textAlign: z.ZodOptional<z.ZodOptional<z.ZodEnum<{
+                start: "start";
+                middle: "middle";
+                end: "end";
+            }>>>;
+            w: z.ZodOptional<z.ZodNumber>;
+            x: z.ZodOptional<z.ZodNumber>;
+            y: z.ZodOptional<z.ZodNumber>;
+        }, z.core.$strip> | z.ZodObject<{
+            _type: z.ZodOptional<z.ZodLiteral<"line">>;
+            color: z.ZodOptional<z.ZodEnum<{
+                red: "red";
+                "light-red": "light-red";
+                green: "green";
+                "light-green": "light-green";
+                blue: "blue";
+                "light-blue": "light-blue";
+                orange: "orange";
+                yellow: "yellow";
+                black: "black";
+                violet: "violet";
+                "light-violet": "light-violet";
+                grey: "grey";
+                white: "white";
+            }>>;
+            note: z.ZodOptional<z.ZodString>;
+            shapeId: z.ZodOptional<z.ZodString>;
+            x1: z.ZodOptional<z.ZodNumber>;
+            x2: z.ZodOptional<z.ZodNumber>;
+            y1: z.ZodOptional<z.ZodNumber>;
+            y2: z.ZodOptional<z.ZodNumber>;
+        }, z.core.$strip> | z.ZodObject<{
+            _type: z.ZodOptional<z.ZodLiteral<"note">>;
+            color: z.ZodOptional<z.ZodEnum<{
+                red: "red";
+                "light-red": "light-red";
+                green: "green";
+                "light-green": "light-green";
+                blue: "blue";
+                "light-blue": "light-blue";
+                orange: "orange";
+                yellow: "yellow";
+                black: "black";
+                violet: "violet";
+                "light-violet": "light-violet";
+                grey: "grey";
+                white: "white";
+            }>>;
+            note: z.ZodOptional<z.ZodString>;
+            shapeId: z.ZodOptional<z.ZodString>;
+            text: z.ZodOptional<z.ZodOptional<z.ZodString>>;
+            x: z.ZodOptional<z.ZodNumber>;
+            y: z.ZodOptional<z.ZodNumber>;
+        }, z.core.$strip> | z.ZodObject<{
+            _type: z.ZodOptional<z.ZodLiteral<"text">>;
+            anchor: z.ZodOptional<z.ZodEnum<{
+                "bottom-center": "bottom-center";
+                "bottom-left": "bottom-left";
+                "bottom-right": "bottom-right";
+                "center-left": "center-left";
+                "center-right": "center-right";
+                center: "center";
+                "top-center": "top-center";
+                "top-left": "top-left";
+                "top-right": "top-right";
+            }>>;
+            color: z.ZodOptional<z.ZodEnum<{
+                red: "red";
+                "light-red": "light-red";
+                green: "green";
+                "light-green": "light-green";
+                blue: "blue";
+                "light-blue": "light-blue";
+                orange: "orange";
+                yellow: "yellow";
+                black: "black";
+                violet: "violet";
+                "light-violet": "light-violet";
+                grey: "grey";
+                white: "white";
+            }>>;
+            fontSize: z.ZodOptional<z.ZodOptional<z.ZodNumber>>;
+            note: z.ZodOptional<z.ZodString>;
+            shapeId: z.ZodOptional<z.ZodString>;
+            text: z.ZodOptional<z.ZodString>;
+            width: z.ZodOptional<z.ZodOptional<z.ZodNumber>>;
+            wrap: z.ZodOptional<z.ZodOptional<z.ZodBoolean>>;
+            x: z.ZodOptional<z.ZodNumber>;
+            y: z.ZodOptional<z.ZodNumber>;
+        }, z.core.$strip> | z.ZodObject<{
+            _type: z.ZodOptional<z.ZodLiteral<"arrow">>;
+            color: z.ZodOptional<z.ZodEnum<{
+                red: "red";
+                "light-red": "light-red";
+                green: "green";
+                "light-green": "light-green";
+                blue: "blue";
+                "light-blue": "light-blue";
+                orange: "orange";
+                yellow: "yellow";
+                black: "black";
+                violet: "violet";
+                "light-violet": "light-violet";
+                grey: "grey";
+                white: "white";
+            }>>;
+            fromId: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+            note: z.ZodOptional<z.ZodString>;
+            shapeId: z.ZodOptional<z.ZodString>;
+            text: z.ZodOptional<z.ZodOptional<z.ZodString>>;
+            toId: z.ZodOptional<z.ZodNullable<z.ZodString>>;
+            x1: z.ZodOptional<z.ZodNumber>;
+            x2: z.ZodOptional<z.ZodNumber>;
+            y1: z.ZodOptional<z.ZodNumber>;
+            y2: z.ZodOptional<z.ZodNumber>;
+            bend: z.ZodOptional<z.ZodOptional<z.ZodNumber>>;
+        }, z.core.$strip> | z.ZodObject<{
+            _type: z.ZodOptional<z.ZodLiteral<"draw">>;
+            color: z.ZodOptional<z.ZodEnum<{
+                red: "red";
+                "light-red": "light-red";
+                green: "green";
+                "light-green": "light-green";
+                blue: "blue";
+                "light-blue": "light-blue";
+                orange: "orange";
+                yellow: "yellow";
+                black: "black";
+                violet: "violet";
+                "light-violet": "light-violet";
+                grey: "grey";
+                white: "white";
+            }>>;
+            fill: z.ZodOptional<z.ZodOptional<z.ZodEnum<{
+                none: "none";
+                tint: "tint";
+                background: "background";
+                solid: "solid";
+                pattern: "pattern";
+            }>>>;
+            note: z.ZodOptional<z.ZodString>;
+            shapeId: z.ZodOptional<z.ZodString>;
+        }, z.core.$strip> | z.ZodObject<{
+            _type: z.ZodOptional<z.ZodLiteral<"unknown">>;
+            note: z.ZodOptional<z.ZodString>;
+            shapeId: z.ZodOptional<z.ZodString>;
+            subType: z.ZodOptional<z.ZodString>;
+            x: z.ZodOptional<z.ZodNumber>;
+            y: z.ZodOptional<z.ZodNumber>;
+        }, z.core.$strip>)[]>;
+    }, z.core.$strip>>;
+}, z.core.$strip>;
+//# sourceMappingURL=UserActionHistoryPartSchema.d.ts.map

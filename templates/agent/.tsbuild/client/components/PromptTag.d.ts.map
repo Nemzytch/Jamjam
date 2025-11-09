@@ -1,0 +1,1 @@
+{"version":3,"file":"PromptTag.d.ts","sourceRoot":"","sources":["../../../client/components/PromptTag.tsx"],"names":[],"mappings":"AAAA,OAAO,EAAa,aAAa,EAAE,MAAM,mBAAmB,CAAA;AAE5D,wBAAgB,SAAS,CAAC,EACzB,IAAI,EACJ,IAAI,EACJ,OAAO,GACP,EAAE;IACF,IAAI,EAAE,MAAM,CAAA;IACZ,IAAI,EAAE,aAAa,CAAA;IACnB,OAAO,CAAC,EAAE,MAAM,IAAI,CAAA;CACpB,2CAUA"}

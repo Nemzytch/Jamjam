@@ -1,0 +1,1 @@
+{"version":3,"file":"Idle.d.ts","sourceRoot":"","sources":["../../../../../src/lib/tools/LaserTool/childStates/Idle.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,SAAS,EAAE,kBAAkB,EAAE,MAAM,gBAAgB,CAAA;AAE9D,qBAAa,IAAK,SAAQ,SAAS;IAClC,OAAgB,EAAE,SAAS;IAElB,QAAQ;IAIR,aAAa,CAAC,IAAI,EAAE,kBAAkB;CAG/C"}

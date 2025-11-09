@@ -1,0 +1,1 @@
+{"version":3,"file":"RootState.d.ts","sourceRoot":"","sources":["../../../../src/lib/editor/tools/RootState.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,mBAAmB,EAAE,MAAM,sBAAsB,CAAA;AAC1D,OAAO,EAAE,SAAS,EAAE,MAAM,aAAa,CAAA;AAEvC,qBAAa,SAAU,SAAQ,SAAS;IACvC,OAAgB,EAAE,SAAS;IAC3B,OAAgB,OAAO,SAAK;WACZ,QAAQ;IAIf,SAAS,CAAC,IAAI,EAAE,mBAAmB;CAc5C"}

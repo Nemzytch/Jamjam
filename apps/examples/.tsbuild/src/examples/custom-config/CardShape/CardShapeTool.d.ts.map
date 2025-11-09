@@ -1,0 +1,1 @@
+{"version":3,"file":"CardShapeTool.d.ts","sourceRoot":"","sources":["../../../../../src/examples/custom-config/CardShape/CardShapeTool.tsx"],"names":[],"mappings":"AAAA,OAAO,EAAE,gBAAgB,EAAE,gBAAgB,EAAE,MAAM,QAAQ,CAAA;AAC3D,qBAAa,aAAc,SAAQ,gBAAgB;IAClD,OAAgB,EAAE,SAAS;IAC3B,OAAgB,OAAO,SAAS;IACvB,SAAS,SAAS;IAElB,aAAa,CAAC,KAAK,EAAE,gBAAgB;CAI9C"}

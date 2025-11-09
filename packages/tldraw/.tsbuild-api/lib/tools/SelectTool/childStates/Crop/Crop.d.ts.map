@@ -1,0 +1,1 @@
+{"version":3,"file":"Crop.d.ts","sourceRoot":"","sources":["../../../../../../src/lib/tools/SelectTool/childStates/Crop/Crop.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,SAAS,EAAE,sBAAsB,EAAE,MAAM,gBAAgB,CAAA;AAOlE,qBAAa,IAAK,SAAQ,SAAS;IAClC,OAAgB,EAAE,SAAS;IAC3B,OAAgB,OAAO,SAAS;WAChB,QAAQ,IAAI,sBAAsB,EAAE;IAIpD,MAAM,SAAK;IAEF,OAAO;IAIhB,OAAO,UAAQ;IACN,MAAM;IAMN,QAAQ;CAMjB"}

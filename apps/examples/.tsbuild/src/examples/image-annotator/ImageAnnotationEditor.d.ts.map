@@ -1,0 +1,1 @@
+{"version":3,"file":"ImageAnnotationEditor.d.ts","sourceRoot":"","sources":["../../../../src/examples/image-annotator/ImageAnnotationEditor.tsx"],"names":[],"mappings":"AAYA,OAAO,EAAE,cAAc,EAAE,MAAM,SAAS,CAAA;AAMxC,wBAAgB,qBAAqB,CAAC,EACrC,KAAK,EACL,MAAM,GACN,EAAE;IACF,KAAK,EAAE,cAAc,CAAA;IACrB,MAAM,CAAC,MAAM,EAAE,IAAI,GAAG,IAAI,CAAA;CAC1B,2CA2IA"}

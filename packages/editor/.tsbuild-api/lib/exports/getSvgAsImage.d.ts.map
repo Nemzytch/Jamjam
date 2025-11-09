@@ -1,0 +1,1 @@
+{"version":3,"file":"getSvgAsImage.d.ts","sourceRoot":"","sources":["../../../src/lib/exports/getSvgAsImage.ts"],"names":[],"mappings":"AAKA,cAAc;AACd,wBAAsB,aAAa,CAClC,SAAS,EAAE,MAAM,EACjB,OAAO,EAAE;IACR,IAAI,EAAE,KAAK,GAAG,MAAM,GAAG,MAAM,CAAA;IAC7B,KAAK,EAAE,MAAM,CAAA;IACb,MAAM,EAAE,MAAM,CAAA;IACd,OAAO,CAAC,EAAE,MAAM,CAAA;IAChB,UAAU,CAAC,EAAE,MAAM,CAAA;CACnB,wBA6ED"}

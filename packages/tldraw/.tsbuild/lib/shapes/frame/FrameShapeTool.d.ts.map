@@ -1,0 +1,1 @@
+{"version":3,"file":"FrameShapeTool.d.ts","sourceRoot":"","sources":["../../../../src/lib/shapes/frame/FrameShapeTool.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,gBAAgB,EAAE,OAAO,EAAa,MAAM,gBAAgB,CAAA;AAErE,cAAc;AACd,qBAAa,cAAe,SAAQ,gBAAgB;IACnD,OAAgB,EAAE,SAAU;IAC5B,OAAgB,OAAO,SAAS;IACvB,SAAS,SAAU;IAEnB,QAAQ,CAAC,KAAK,EAAE,OAAO,GAAG,IAAI,GAAG,IAAI;CAiC9C"}

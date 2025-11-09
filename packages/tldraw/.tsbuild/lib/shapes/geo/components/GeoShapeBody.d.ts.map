@@ -1,0 +1,1 @@
+{"version":3,"file":"GeoShapeBody.d.ts","sourceRoot":"","sources":["../../../../../src/lib/shapes/geo/components/GeoShapeBody.tsx"],"names":[],"mappings":"AAAA,OAAO,EAAiB,UAAU,EAAE,MAAM,gBAAgB,CAAA;AAM1D,wBAAgB,YAAY,CAAC,EAC5B,KAAK,EACL,WAAW,EACX,UAAU,GACV,EAAE;IACF,KAAK,EAAE,UAAU,CAAA;IACjB,WAAW,EAAE,OAAO,CAAA;IACpB,UAAU,EAAE,OAAO,CAAA;CACnB,2CAyBA"}

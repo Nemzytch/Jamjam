@@ -1,0 +1,1 @@
+{"version":3,"file":"ExampleWrapper.d.ts","sourceRoot":"","sources":["../../src/ExampleWrapper.tsx"],"names":[],"mappings":"AAGA,OAAO,EAAE,OAAO,EAAE,MAAM,YAAY,CAAA;AAEpC,wBAAgB,cAAc,CAAC,EAC9B,OAAO,EACP,SAAS,EAAE,SAAS,GACpB,EAAE;IACF,OAAO,EAAE,OAAO,CAAA;IAChB,SAAS,EAAE,KAAK,CAAC,aAAa,CAAC;QAAE,MAAM,CAAC,EAAE,MAAM,CAAA;KAAE,CAAC,CAAA;CACnD,2CAMA"}

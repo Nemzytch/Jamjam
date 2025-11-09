@@ -1,0 +1,1 @@
+{"version":3,"file":"CircleClipShapeTool.d.ts","sourceRoot":"","sources":["../../../../src/examples/custom-clipping-shape/CircleClipShapeTool.tsx"],"names":[],"mappings":"AAAA,OAAO,EAAE,SAAS,EAAE,eAAe,EAAE,MAAM,QAAQ,CAAA;AAGnD,qBAAa,mBAAoB,SAAQ,SAAS;IACjD,OAAgB,EAAE,SAAgB;IAEzB,OAAO,IAAI,IAAI;IAIf,aAAa,CAAC,IAAI,EAAE,UAAU,CAAC,eAAe,CAAC,eAAe,CAAC,CAAC,CAAC,CAAC,CAAC;CAe5E"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"playing-card-tool.d.ts","sourceRoot":"","sources":["../../../../../src/examples/bounds-snapping-shape/PlayingCardShape/playing-card-tool.tsx"],"names":[],"mappings":"AAAA,OAAO,EAAE,gBAAgB,EAAE,MAAM,QAAQ,CAAA;AACzC,qBAAa,eAAgB,SAAQ,gBAAgB;IACpD,OAAgB,EAAE,SAAgB;IAClC,OAAgB,OAAO,SAAS;IACvB,SAAS,SAAgB;CAClC"}

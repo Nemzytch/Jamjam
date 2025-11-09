@@ -1,0 +1,1 @@
+{"version":3,"file":"PointHighlight.d.ts","sourceRoot":"","sources":["../../../../client/components/highlights/PointHighlight.tsx"],"names":[],"mappings":"AAAA,OAAO,EAAgB,QAAQ,EAAuB,MAAM,QAAQ,CAAA;AAEpE,MAAM,WAAW,mBAAmB;IACnC,SAAS,EAAE,QAAQ,CAAA;IACnB,KAAK,EAAE,MAAM,CAAA;IACb,UAAU,EAAE,OAAO,CAAA;CACnB;AAED,wBAAgB,cAAc,CAAC,EAAE,SAAS,EAAE,KAAK,EAAE,UAAU,EAAE,EAAE,mBAAmB,2CAuBnF"}

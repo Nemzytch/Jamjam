@@ -1,0 +1,1 @@
+{"version":3,"file":"DefaultDebugMenu.d.ts","sourceRoot":"","sources":["../../../../../src/lib/ui/components/DebugMenu/DefaultDebugMenu.tsx"],"names":[],"mappings":"AAAA,OAAO,EAAE,SAAS,EAAE,MAAM,OAAO,CAAA;AAWjC,cAAc;AACd,MAAM,WAAW,kBAAkB;IAClC,QAAQ,CAAC,EAAE,SAAS,CAAA;CACpB;AAED,qBAAqB;AACrB,wBAAgB,gBAAgB,CAAC,EAAE,QAAQ,EAAE,EAAE,kBAAkB,2CAiBhE"}

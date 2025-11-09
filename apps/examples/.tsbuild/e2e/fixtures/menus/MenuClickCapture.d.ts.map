@@ -1,0 +1,1 @@
+{"version":3,"file":"MenuClickCapture.d.ts","sourceRoot":"","sources":["../../../../e2e/fixtures/menus/MenuClickCapture.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,OAAO,EAAE,IAAI,EAAE,MAAM,kBAAkB,CAAA;AAEhD,qBAAa,gBAAgB;aAGA,IAAI,EAAE,IAAI;IAFtC,QAAQ,CAAC,OAAO,EAAE,OAAO,CAAA;gBAEG,IAAI,EAAE,IAAI;CAItC"}

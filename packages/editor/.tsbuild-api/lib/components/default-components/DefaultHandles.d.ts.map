@@ -1,0 +1,1 @@
+{"version":3,"file":"DefaultHandles.d.ts","sourceRoot":"","sources":["../../../../src/lib/components/default-components/DefaultHandles.tsx"],"names":[],"mappings":"AAAA,OAAO,EAAE,SAAS,EAAE,MAAM,OAAO,CAAA;AAEjC,cAAc;AACd,MAAM,WAAW,cAAc;IAC9B,QAAQ,EAAE,SAAS,CAAA;CACnB;AAED,qBAAqB;AACrB,eAAO,MAAM,cAAc,GAAI,cAAc,cAAc,4CAM1D,CAAA"}

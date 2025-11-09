@@ -1,0 +1,1 @@
+{"version":3,"file":"useEditableRichText.d.ts","sourceRoot":"","sources":["../../../../src/lib/shapes/shared/useEditableRichText.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,UAAU,EAAE,SAAS,EAAyC,MAAM,gBAAgB,CAAA;AAK7F,cAAc;AACd,wBAAgB,mBAAmB,CAAC,OAAO,EAAE,SAAS,EAAE,IAAI,EAAE,MAAM,EAAE,QAAQ,CAAC,EAAE,UAAU;;;;;;;;;;;uBAuBrF,aAAa;iCASF;QAAE,QAAQ,EAAE,UAAU,CAAA;KAAE;;EAmBxC"}

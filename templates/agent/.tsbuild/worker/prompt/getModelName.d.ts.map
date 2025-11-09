@@ -1,0 +1,1 @@
+{"version":3,"file":"getModelName.d.ts","sourceRoot":"","sources":["../../../worker/prompt/getModelName.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,WAAW,EAAE,MAAM,gCAAgC,CAAA;AAC5D,OAAO,EAAE,cAAc,EAAsB,MAAM,WAAW,CAAA;AAE9D;;GAEG;AACH,wBAAgB,YAAY,CAAC,MAAM,EAAE,WAAW,GAAG,cAAc,CAWhE"}

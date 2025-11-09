@@ -1,0 +1,1 @@
+{"version":3,"file":"LaserTool.d.ts","sourceRoot":"","sources":["../../../../src/lib/tools/LaserTool/LaserTool.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,SAAS,EAAE,sBAAsB,EAAE,MAAM,gBAAgB,CAAA;AAIlE,cAAc;AACd,qBAAa,SAAU,SAAQ,SAAS;IACvC,OAAgB,EAAE,SAAU;IAC5B,OAAgB,OAAO,SAAS;WAChB,QAAQ,IAAI,sBAAsB,EAAE;IAGpD,OAAgB,UAAU,UAAQ;IAEzB,OAAO;CAGhB"}

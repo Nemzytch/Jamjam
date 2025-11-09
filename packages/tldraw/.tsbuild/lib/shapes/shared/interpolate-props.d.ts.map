@@ -1,0 +1,1 @@
+{"version":3,"file":"interpolate-props.d.ts","sourceRoot":"","sources":["../../../../src/lib/shapes/shared/interpolate-props.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,kBAAkB,EAAkB,MAAM,gBAAgB,CAAA;AAEnE,cAAc;AACd,eAAO,MAAM,mBAAmB,GAC/B,eAAe,kBAAkB,EAAE,EACnC,aAAa,kBAAkB,EAAE,EACjC,UAAU,MAAM,KACd,kBAAkB,EAqCpB,CAAA"}

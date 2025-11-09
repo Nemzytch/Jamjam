@@ -1,0 +1,1 @@
+{"version":3,"file":"ImagePicker.d.ts","sourceRoot":"","sources":["../../../../src/examples/image-annotator/ImagePicker.tsx"],"names":[],"mappings":"AAMA,wBAAgB,WAAW,CAAC,EAC3B,aAAa,GACb,EAAE;IACF,aAAa,CAAC,KAAK,EAAE;QAAE,GAAG,EAAE,MAAM,CAAC;QAAC,KAAK,EAAE,MAAM,CAAC;QAAC,MAAM,EAAE,MAAM,CAAC;QAAC,IAAI,EAAE,MAAM,CAAA;KAAE,GAAG,IAAI,CAAA;CACxF,2CA0DA"}

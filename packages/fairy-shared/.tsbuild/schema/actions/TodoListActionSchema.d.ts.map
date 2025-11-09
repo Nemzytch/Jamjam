@@ -1,0 +1,1 @@
+{"version":3,"file":"TodoListActionSchema.d.ts","sourceRoot":"","sources":["../../../src/schema/actions/TodoListActionSchema.ts"],"names":[],"mappings":"AAAA,OAAO,CAAC,MAAM,KAAK,CAAA;AAEnB,eAAO,MAAM,oBAAoB;;;;;;;;;iBAU9B,CAAA;AAEH,MAAM,MAAM,cAAc,GAAG,CAAC,CAAC,KAAK,CAAC,OAAO,oBAAoB,CAAC,CAAA"}

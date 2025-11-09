@@ -1,0 +1,1 @@
+{"version":3,"file":"ChatHistoryPrompt.d.ts","sourceRoot":"","sources":["../../../../client/components/chat-history/ChatHistoryPrompt.tsx"],"names":[],"mappings":"AAAA,OAAO,EAAE,MAAM,EAAE,MAAM,QAAQ,CAAA;AAC/B,OAAO,EAAE,qBAAqB,EAAE,MAAM,uCAAuC,CAAA;AAI7E,wBAAgB,iBAAiB,CAAC,EACjC,IAAI,EACJ,MAAM,GACN,EAAE;IACF,IAAI,EAAE,qBAAqB,CAAA;IAC3B,MAAM,EAAE,MAAM,CAAA;CACd,2CAoBA"}

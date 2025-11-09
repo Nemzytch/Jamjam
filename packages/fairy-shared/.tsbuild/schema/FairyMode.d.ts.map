@@ -1,0 +1,1 @@
+{"version":3,"file":"FairyMode.d.ts","sourceRoot":"","sources":["../../src/schema/FairyMode.ts"],"names":[],"mappings":"AAQA,MAAM,MAAM,SAAS,GAAG,CAAC,OAAO,sBAAsB,CAAC,CAAC,MAAM,CAAC,CAAA;AAE/D,eAAO,MAAM,sBAAsB;;;;;;;;;;;;EAgBC,CAAA;AAEpC,eAAO,MAAM,cAAc,0CAAgD,CAAA;AAC3E,eAAO,MAAM,0BAA0B;;;;;;;;;;;;;;CAEtC,CAAA;AAED,wBAAgB,YAAY,CAAC,EAAE,EAAE,SAAS,CAAC,IAAI,CAAC,GAAG,SAAS,CAG3D"}
